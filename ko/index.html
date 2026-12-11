@@ -5,22 +5,20 @@
 <p>운영자: TeamDoodle · 대표 및 개인정보 관련 연락 담당: 안은석<br>이메일: <a href="mailto:teamdoodle.dev@gmail.com">teamdoodle.dev@gmail.com</a></p>
 <section id="common"><p class="scope">TeamDoodle이 제공하는 모든 게임에 적용합니다. 게임에 따라 아래 항목 중 해당 기능이 있는 부분만 처리합니다.</p>
 <h2>1. 처리하는 정보와 목적</h2><ul>
-<li><strong>계정과 로그인</strong> (계정 기능이 있는 게임): 게임 사용자 식별자(게스트 포함), 닉네임, 인증 정보, Google 연동 시 Google 고유 식별자를 계정 생성·로그인·연동·관리에 사용합니다. Google 로그인을 선택하면 ID 토큰이 서버로 전송되며 이메일 주소와 이름이 포함될 수 있습니다. 서버는 토큰 검증 후 계정 식별자를 사용하며 이메일·이름은 별도의 계정 정보 항목으로 저장하지 않습니다. Google 비밀번호는 수집하지 않습니다.</li>
+<li><strong>계정과 로그인</strong> (계정 기능이 있는 게임): 게임 사용자 식별자(게스트 포함), 닉네임, 인증 정보, Google 연동 시 Google 고유 식별자를 계정 생성·로그인·연동·관리에 사용합니다. Google 로그인을 선택하면 ID 토큰이 서버로 전송되며 이메일 주소와 이름이 포함될 수 있습니다. 서버는 토큰 검증 후 계정 식별자를 사용하며 이메일·이름은 별도의 계정 정보 항목으로 저장하지 않습니다.</li>
 <li><strong>게임 진행</strong>: 스테이지 진행도, 설정, 재화·강화·전투·보상 기록, 구매한 상품의 보유 여부를 게임 제공과 저장에 사용합니다. 게임에 따라 기기에만 저장하거나 서버에도 저장합니다.</li>
 <li><strong>이용 분석</strong> (분석 도구가 있는 게임): 분석용 식별자, 기기·앱·세션 정보, 플레이 기록(시작·종료, 결과, 도달 단계, 플레이 시간, 처치 수, 피해량, 선택 기록 등)을 이용 현황과 밸런스 개선에 사용합니다. GameAnalytics는 접속 IP를 바탕으로 국가를 추론합니다.</li>
 <li><strong>진단</strong>: Unity 진단 기능과 Additional Recommended Data로 설치별 식별자, 기기·앱·엔진·세션 정보와 충돌·오류·성능 정보를 처리해 오류 분석과 안정성 개선에 사용합니다. 이때 국가 정보는 기기 로케일을 바탕으로 합니다.</li>
 <li><strong>광고</strong> (광고가 있는 게임): 광고 SDK가 대략적인 위치, 광고 ID 등 기기 식별자, 광고와의 상호작용, 진단 정보를 광고, 분석, 부정 사용 방지·보안·법규 준수에 사용합니다. 위치·식별자·상호작용은 광고 사업자 등 제3자와 공유합니다. 광고 SDK는 앱 실행 시 초기화되므로 광고를 보지 않아도 수집될 수 있습니다.</li>
 <li><strong>인앱 결제</strong> (유료 상품이 있는 게임): 결제는 Google Play가 처리하며 운영자는 카드 번호 같은 결제 수단 정보를 받지 않습니다. 결제 SDK는 대략적인 위치, 식별자, 구매 기록, 오류·성능 정보를 앱 기능과 분석에 사용합니다.</li>
 <li><strong>문의와 삭제 요청</strong>: 보낸 이메일 주소, 문의 내용, 제공한 닉네임·계정 연동 정보를 요청 처리와 본인 확인에 사용합니다.</li></ul>
-<p>광고가 있는 게임은 별도 동의 창 없이 광고 SDK에 GDPR 동의 "아니요", CCPA 판매 거부 "예", COPPA(아동 대상) "아니요"를 전달합니다. 이 값을 전달해도 위 수집이 모두 멈추는 것은 아닙니다.</p>
 <h2>2. 외부 서비스</h2><div class="table-wrap"><table><tr><th>업체</th><th>용도</th></tr>
 <tr><td>Unity Technologies (LevelPlay, In-App Purchasing, 진단)</td><td>광고, 결제 연동, 오류 진단</td></tr>
 <tr><td>Google (로그인, Play 결제, Gmail)</td><td>로그인, 결제, 문의 접수</td></tr>
 <tr><td>GameAnalytics</td><td>이용 분석 (운영자의 지시에 따라 처리)</td></tr>
 <tr><td>Amazon Web Services EC2·RDS (서울 리전)</td><td>게임 서버와 데이터베이스</td></tr></table></div>
-<p>Unity는 기술지원·사업상 권고 제공에서는 처리수탁자로, 집계 인사이트와 모델링에서는 독립적인 처리 주체로 정보를 이용합니다. 집계 결과를 만드는 과정에서 식별 가능한 원천정보가 처리될 수 있습니다.</p>
 <h2>3. 보관과 삭제</h2><ul>
-<li>계정과 서버 저장 데이터: 계정 삭제가 완료되면 삭제합니다. 복구 유예기간은 없으며, 같은 Google 계정으로 다시 가입하면 새 사용자 ID와 초기 상태로 시작합니다.</li>
+<li>계정과 서버 저장 데이터: 계정 삭제가 완료되면 삭제합니다.</li>
 <li>기기에 저장된 데이터: 앱을 지우면 삭제됩니다(운영체제 백업본은 별도).</li>
 <li>Unity Diagnostics의 개인정보 기본 보관기간은 90일입니다. Unity가 독립적인 처리 주체로 이용하는 정보에는 이 기간이 일괄 적용되지 않으며, 처리 목적, 법적 보관 의무, 분쟁 대응 필요성에 따라 보관합니다.</li>
 <li>GameAnalytics: 원시·주석 데이터 1개월, Player Warehouse 1년, Player Lookup 18개월. 게임 계정 삭제 즉시 외부 서비스의 모든 기록이 삭제되는 것은 아닙니다.</li>
@@ -33,4 +31,4 @@
 <p>게임 서버와 데이터베이스(AWS 서울 리전)는 국내에서 처리합니다. 국외 처리를 원하지 않으면 위 이메일로 연락해 주세요. 진단·분석 전송만 끄는 앱 내 설정은 없으며, 앱 이용을 중단하면 새로운 전송을 피할 수 있습니다.</p></section>
 <section id="doodle-defense"><h2>5. 계정 삭제 (계정 기능이 있는 게임)</h2><p>끄적끄적 디펜스는 로비 메뉴 → 계정 삭제에서 닉네임을 입력하고 확인해 삭제할 수 있습니다. 앱을 쓸 수 없으면 이메일로 요청할 수 있습니다. 자세한 절차는 <a href="../delete-account/">계정 삭제 안내</a>를 확인해 주세요.</p></section>
 <section><h2>6. 이용자 권리와 보호 조치</h2><p>개인정보 열람·정정·삭제·처리정지·동의 철회는 위 이메일로 요청합니다. 문의에는 게임 이름을 알려 주세요. 타인의 계정이 삭제되지 않도록 본인 확인이 필요할 수 있으며, 처리 결과나 제한 사유를 안내합니다. Android 설정에서 광고 ID를 삭제하거나 재설정할 수 있습니다.</p><p>운영자는 개인정보 접근을 필요한 범위로 제한하고 보호 조치를 적용합니다. 비밀번호, 인증 토큰, 기기의 게스트 ID, 신분증 번호는 이메일로 보내지 마세요.</p>
-<h2>7. 변경과 관련 문서</h2><p>방침이 바뀌면 이 페이지에 내용과 시행일을 알립니다.</p><ul><li><a href="https://docs.unity.com/en-us/cloud/developer-data/privacy-overview">Unity Diagnostics 개인정보 안내</a></li><li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 게임 이용자 개인정보처리방침</a></li><li><a href="https://www.gameanalytics.com/trust/eu-data-processing-addendum">GameAnalytics 데이터 처리 부속약정</a></li></ul></section></main><footer>© TeamDoodle · <a href="mailto:teamdoodle.dev@gmail.com">teamdoodle.dev@gmail.com</a></footer></body></html>
+<h2>7. 변경 안내</h2><p>방침이 바뀌면 이 페이지에 내용과 시행일을 알립니다.</p></section></main><footer>© TeamDoodle · <a href="mailto:teamdoodle.dev@gmail.com">teamdoodle.dev@gmail.com</a></footer></body></html>
